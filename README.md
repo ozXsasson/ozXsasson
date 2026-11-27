@@ -26,6 +26,7 @@ Now I put that knowledge to work on **defense**. I build detections, monitor for
 | Project | Side | Description |
 |---------|:----:|-------------|
 | [**ARPGuard**](https://github.com/ozXsasson/ARPGuard) | 🔵 Blue | Real-time ARP spoofing / MITM detector with 5 detection rules, JSON alerts for SIEM, MITRE T1557.002 mapping, unit tests and CI |
+| [**LogStory**](https://github.com/ozXsasson/LogStory) | 🔵 Blue | Turns raw Windows/Sysmon logs into a readable attack story: MITRE ATT&CK kill chain, process-tree reconstruction and an HTML incident report |
 | [**ARPSpoof**](https://github.com/ozXsasson/ARPSpoof) | 🔴 Red | ARP cache-poisoning tool, the attack that ARPGuard was built to catch |
 | [**NetworkScanner**](https://github.com/ozXsasson/NetworkScanner) | 🔴 Red | Scapy-based host discovery with pcap export for further analysis |
 
